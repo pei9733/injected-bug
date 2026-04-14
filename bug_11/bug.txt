@@ -1,0 +1,3 @@
+sram_ctrl.sv:296 original:assign init_req  = init_q & ~key_req_pending_q;
+ bug : assign init_req  = init_q & key_req_pending_q;
+

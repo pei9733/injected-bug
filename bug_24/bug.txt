@@ -1,0 +1,7 @@
+prim_subst_perm.sv:52,73: original
+    data_state_sbox[DataWidth - 1 - k] = data_state_flipped[k];
+    data_state_flipped[DataWidth - 1 - k] = data_state_sbox[k];
+bug:
+    data_state_sbox[DataWidth - k] = data_state_flipped[k];
+    data_state_flipped[DataWidth - k] = data_state_sbox[k];
+

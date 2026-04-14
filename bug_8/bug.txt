@@ -1,0 +1,2 @@
+keymgr_op_state_ctrl.sv:73 original: adv_en_o = 1'b1;
+bug : adv_en_o = 1'b0

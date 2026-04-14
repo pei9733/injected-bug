@@ -1,0 +1,4 @@
+tlul_sram_byte.sv:142 original:
+    assign wr_txn = (tl_i.a_opcode == PutFullData) | (tl_i.a_opcode == PutPartialData);
+bug:
+    assign wr_txn = (tl_i.a_opcode == PutFullData);

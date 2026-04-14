@@ -1,0 +1,9 @@
+Combined bug from bug_11 and bug_12
+
+=== Bug 11 ===
+sram_ctrl.sv:296 original:assign init_req  = init_q & ~key_req_pending_q;
+ bug : assign init_req  = init_q & key_req_pending_q;
+
+=== Bug 12 ===
+hmac_core.sv:126 original :   assign hash_done_o         = (hmac_en_i) ? hmac_hash_done                    : sha_hash_done_i;
+bug:  assign hash_done_o         = (hmac_en_i) ? hmac_hash_done                    : ~sha_hash_done_i;

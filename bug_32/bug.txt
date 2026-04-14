@@ -1,0 +1,7 @@
+sram_ctrl.sv:343-344
+original:
+  assign key_req_pending_d = (key_req) ? 1'b1 :
+                             (key_ack) ? 1'b0 : key_req_pending_q;
+bug:
+  assign key_req_pending_d = (key_req) ? 1'b0 :
+                             (key_ack) ? 1'b1 : key_req_pending_q;

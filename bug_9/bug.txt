@@ -1,0 +1,5 @@
+otbn_core.sv:819  original: assign rf_bignum_wr_sec_wipe_err = sec_wipe_wdr_q & ~secure_wipe_running_o;
+bug: assign rf_bignum_wr_sec_wipe_err = sec_wipe_wdr_q & secure_wipe_running_o;
+
+
+

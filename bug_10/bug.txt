@@ -1,0 +1,2 @@
+kmac.sv:478 original  assign hw2reg.status.fifo_full.d   = msgfifo_full;
+bug : assign hw2reg.status.fifo_full.d   = ~msgfifo_full;

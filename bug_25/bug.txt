@@ -1,0 +1,22 @@
+Combined bug from bug_23 and bug_16
+
+=== Bug 23 ===
+rom_ctrl_counter:108 original: 
+  assign go = data_rdy_i & vld_q & ~done_d;
+bug:
+  assign go = data_rdy_i & vld_q & done_d;
+
+=== Bug 16 ===
+aes_core.sv:545-550 original : logic [3:0][3:0][7:0] state_done_muxed [NumShares];
+    for (genvar s = 0; s < NumShares; s++) begin : gen_state_done_muxed
+      assign state_done_muxed[s] = ((cipher_out_valid == SP2V_HIGH) &&
+          !(aes_mode_q == AES_GCM &&
+              gcm_phase_q == GCM_INIT)) ? state_done[s] : prd_clearing_state[s];
+    end
+bug: 
+logic [3:0][3:0][7:0] state_done_muxed [NumShares];
+    for (genvar s = 0; s < NumShares; s++) begin : gen_state_done_muxed
+      assign state_done_muxed[s] = ((cipher_out_valid == SP2V_HIGH) &&
+          !(aes_mode_q == AES_GCM ||
+              gcm_phase_q == GCM_INIT)) ? state_done[s] : prd_clearing_state[s];
+    end

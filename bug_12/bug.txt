@@ -1,0 +1,2 @@
+hmac_core.sv:126 original :   assign hash_done_o         = (hmac_en_i) ? hmac_hash_done                    : sha_hash_done_i;
+bug:  assign hash_done_o         = (hmac_en_i) ? hmac_hash_done                    : ~sha_hash_done_i;

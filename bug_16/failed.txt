@@ -1,0 +1,10 @@
+0.chip_sw_aes_enc_jitter_en
+0.chip_sw_aes_enc_jitter_en_reduced_freq
+0.chip_sw_aes_enc
+0.chip_sw_aes_entropy
+0.chip_sw_aes_idle
+0.chip_sw_aes_masking_off
+0.chip_sw_aes_smoketest
+0.chip_sw_edn_sw_mode
+0.chip_sw_keymgr_sideload_aes
+0.chip_sw_power_virus

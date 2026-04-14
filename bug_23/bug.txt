@@ -1,0 +1,4 @@
+rom_ctrl_counter:108 original: 
+  assign go = data_rdy_i & vld_q & ~done_d;
+bug:
+  assign go = data_rdy_i & vld_q & done_d;

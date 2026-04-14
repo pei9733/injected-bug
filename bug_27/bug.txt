@@ -1,0 +1,4 @@
+timer_core.sv:39
+original:  assign tick = active & (tick_count >= prescaler);
+bug:
+  assign tick = active & (tick_count > prescaler);

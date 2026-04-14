@@ -1,0 +1,8 @@
+tlul_socker_1n.sv:132-135: original:   assign hold_all_requests =
+      (num_req_outstanding != '0) &
+      (dev_select_t != dev_select_outstanding);
+
+bug:
+  assign hold_all_requests =
+      (num_req_outstanding != '0) &
+      (dev_select_t == dev_select_outstanding);
